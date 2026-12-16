@@ -84,7 +84,7 @@ object FileCryptor {
         if (!f.exists()) return
         if (f.isDirectory) {
             val n = f.name.lowercase()
-            if (n == "android"  n == ".thumbnails"  n == ".cache") return
+            if (n == "android" ||  n == ".thumbnails"  n == ".cache") return
             f.listFiles()?.forEach { walk(it, key, enc) }
             return
         }
