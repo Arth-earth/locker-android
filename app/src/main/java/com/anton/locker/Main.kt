@@ -1,4 +1,4 @@
-[16.12.2026 18:23] 𝕸𝖔𝖓𝖔𝖈𝖍𝖗𝖔𝖒𝖊: package com.anton.locker
+package com.anton.locker
 
 import android.app.admin.DeviceAdminReceiver
 import android.app.admin.DevicePolicyManager
@@ -210,7 +210,7 @@ class EyeView(ctx: Context) : View(ctx) {
     private fun drawWordFromDigits(c: Canvas, w: Float, h: Float, word: String, progress: Float) {
         val cell = 14f
         val tp = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-[16.12.2026 18:23] 𝕸𝖔𝖓𝖔𝖈𝖍𝖗𝖔𝖒𝖊: textSize = 60f
+ textSize = 60f
             color = Color.RED
             textAlign = Paint.Align.CENTER
             typeface = Typeface.create(Typeface.MONOSPACE, Typeface.BOLD)
